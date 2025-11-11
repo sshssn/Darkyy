@@ -13,8 +13,8 @@ export function FetchNews(props: ViewProps): Malevic.Child {
             checked={props.data.settings.fetchNews}
             label="Notify of news"
             description={props.data.settings.fetchNews ?
-                "Notifying of Dark Reader's news" :
-                "Not Notifying of Dark Reader's news"}
+                "Notifying of Darkyy's news" :
+                "Not Notifying of Darkyy's news"}
             onChange={onFetchNewsChange}
         />
     );

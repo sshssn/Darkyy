@@ -1,7 +1,6 @@
 import {m} from 'malevic';
 import {getContext} from 'malevic/dom';
 
-import {DEVTOOLS_DOCS_URL} from '../../../utils/links';
 import {isFirefox} from '../../../utils/platform';
 import {Button, MessageBox} from '../../controls';
 
@@ -122,9 +121,7 @@ export function ConfigEditor(props: ConfigEditorProps): Malevic.Child {
                 {props.apply ? <Button onclick={apply}>Apply</Button> : null}
             </div>
             <p class="description">
-                Read about this tool <strong><a href={DEVTOOLS_DOCS_URL} target="_blank" rel="noopener noreferrer">here</a></strong>.
-                If a <strong>popular</strong> website looks incorrect
-                e-mail to <strong>support@darkreader.org</strong>
+                Use this tool to configure site-specific fixes and customizations.
             </p>
             {dialog}
         </div>

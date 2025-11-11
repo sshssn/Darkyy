@@ -3,40 +3,52 @@
 @more-settings-line-height: 2 * @size-border + @size-control-inner + @size-text-small-height;  
 
 .header {
-    display: grid;
-    grid:
-        "logo logo"
-        "site-toggle app-toggle"
-        / 5.5fr 4.5fr;
-    grid-gap: @indent-small;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
     width: 100%;
 
     &__logo {
-        background-image: url('../assets/images/darkreader-type.svg');
-        background-size: 100%;
-        grid-area: logo;
-        height: @popup-content-width / 10;
+        height: auto;
         outline: none;
-        text-indent: -999rem;
-        width: @popup-content-width;
-
-        &:hover {
-            filter: brightness(1.05);
-        }
+        width: 100%;
+        color: @color-heading;
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-align: center;
+        line-height: 1.3;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        padding: 0;
+        margin: 0 0 1rem 0;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
 
     &__control {
         display: flex;
         flex-direction: column;
+        background: fade(@color-control-back, 40%);
+        border-radius: 0.5rem;
+        padding: 1rem;
+        border: 1px solid fade(@color-border, 10%);
+        transition: all @time-fast;
+        gap: 0.75rem;
+        min-width: 0;
+        width: 100%;
+        box-sizing: border-box;
+
+        &:hover {
+            background: fade(@color-control-back, 50%);
+            border-color: fade(@color-border, 20%);
+        }
     }
 
     &__site-toggle {
-        grid-area: site-toggle;
         min-width: 0;
     }
 
     &__app-toggle {
-        grid-area: app-toggle;
         min-width: 0;
         position: relative;
 
@@ -62,33 +74,39 @@
 
     &__more-settings-button {
         cursor: pointer;
-        font-size: @size-text-small;
-        line-height: @size-text-small-height;
+        font-size: 0.75rem;
+        line-height: 1rem;
         text-align: center;
         user-select: none;
+        color: fade(@color-control-fore, 70%);
+        padding: 0.375rem 0.5rem;
+        border-radius: 0.375rem;
+        transition: all @time-fast;
+        margin-top: 0.25rem;
 
         &:hover {
-            text-decoration: underline;
+            background: fade(@color-control-hover, 30%);
+            color: @color-control-fore;
         }
 
         &__icon {
-            height: @size-text-small;
-            margin-right: 0.125rem;
+            height: 0.75rem;
+            margin-right: 0.25rem;
             position: relative;
-            top: 0.0625rem;
-            width: @size-text-small;
+            top: 0.125rem;
+            width: 0.75rem;
 
             g {
-                fill: @color-fore;
+                fill: currentColor;
             }
         }
 
         &--off {
-            color: @color-heading;
+            color: fade(@color-heading, 60%);
         }
 
         &--off &__icon g {
-            fill: @color-heading;
+            fill: currentColor;
         }
     }
 

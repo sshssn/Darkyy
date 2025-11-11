@@ -1,7 +1,7 @@
 {
-  "name": "darkreader",
-  "version": "4.9.113",
-  "description": "Dark mode for every website",
+  "name": "darkyy",
+  "version": "0.1.0-beta",
+  "description": "Darkyy - Dark mode for every website",
   "scripts": {
     "api": "node --max-old-space-size=3072 tasks/cli.js build --api",
     "build": "node --max-old-space-size=3072 tasks/cli.js build --release",
@@ -43,7 +43,7 @@
     "type": "git",
     "url": "https://github.com/darkreader/darkreader.git"
   },
-  "author": "Alexander Shutau <darkreaderapp@gmail.com> (https://darkreader.org/)",
+  "author": "Darkyy",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/darkreader/darkreader/issues"
@@ -58,10 +58,6 @@
     "eye-care"
   ],
   "homepage": "https://darkreader.org/",
-  "funding": {
-    "type": "opencollective",
-    "url": "https://opencollective.com/darkreader/donate"
-  },
   "dependencies": {
     "malevic": "0.20.2"
   },

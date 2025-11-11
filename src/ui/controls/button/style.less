@@ -1,34 +1,50 @@
 @import "../../theme";
 
 .button {
-    background-color: @color-control-back;
-    border: @size-border solid @color-border;
-    box-sizing: content-box;
+    background-color: fade(@color-control-back, 60%);
+    border: 1px solid fade(@color-border, 20%);
+    border-radius: 0.5rem;
+    box-sizing: border-box;
     color: @color-control-fore;
     cursor: pointer;
-    display: inline-block;
-    height: @size-control-inner;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: @size-control-inner;
+    height: auto;
     line-height: @size-text-normal;
     min-width: @size-control-inner;
     outline: none;
-    overflow: hidden;
-    padding: 0;
+    overflow: visible;
+    padding: 0.5rem 0.75rem;
     text-align: center;
-    transition: background-color @time-slow;
+    transition: all @time-fast;
     -moz-user-select: none;
     user-select: none;
+    font-weight: 600;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 
     &:hover {
-        background-color: @color-control-hover;
-        transition: background-color @time-fast;
+        background-color: fade(@color-control-hover, 70%);
+        border-color: fade(@color-border, 30%);
+        transform: translateY(-1px);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
     }
 
     &:active {
-        background-color: @color-control-active;
+        background-color: fade(@color-control-active, 80%);
+        transform: translateY(0);
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
     }
 
     &__wrapper {
         height: 100%;
         width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.25rem;
     }
 }

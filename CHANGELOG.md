@@ -1,3 +1,11 @@
+# 0.1.0-beta (Darkyy Rebrand)
+
+- Rebranded to Darkyy (beta v0.1)
+- Updated all user-facing strings from "Dark Reader" to "Darkyy"
+- Updated icons with new Darkyy branding
+- Updated extension name to "Darkyy (beta v0.1)"
+- Updated documentation and README
+
 # 4.9.113 (November 4, 2025)
 
 - Fixed processing unresolved nested CSS variables fallbacks.

@@ -2,7 +2,7 @@
 @import "../shared";
 
 @popup-content-width: 15rem;
-@popup-content-height: 30rem;
+@popup-content-height: 33rem;
 @popup-content-padding: 1rem;
 
 @import "./components/custom-settings-toggle/style";
@@ -18,38 +18,36 @@
 
 body {
     align-items: stretch;
-    box-sizing: content-box;
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     height: @popup-content-height;
-    margin: 0 auto;
-    padding: @popup-content-padding;
+    margin: 0;
+    padding: 0;
     position: relative;
-    width: @popup-content-width;
+    width: 100%;
+    max-width: @popup-content-width;
+    background: @color-back;
+    gap: 0;
+    overflow: hidden;
 }
 
 .header {
     flex: none;
+    padding: 1.25rem 1.25rem 1rem 1.25rem;
 }
 
 .tab-panel {
-    flex: auto;
-    margin-top: @indent-large;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
 }
 
 footer {
-    align-items: stretch;
-    display: flex;
-    flex: none;
-    flex-direction: column;
-    justify-content: center;
-    margin-top: @indent-large;
-
-    p {
-        margin: 0 0 @size-border 0;
-        text-align: center;
-        white-space: pre;
-    }
+    display: none;
 }
 
 .footer-links {
@@ -81,13 +79,17 @@ footer {
     flex-direction: row;
     justify-content: stretch;
     width: 100%;
+    gap: 0.5rem;
 
     > * {
         flex: auto;
+        border-radius: 0.5rem;
+        transition: all @time-fast;
     }
 
-    > :not(:first-child) {
-        margin-left: @indent-small;
+    > *:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 2px 8px fade(@color-control-active, 30%);
     }
 }
 
@@ -374,11 +376,10 @@ footer {
 }
 
 //
-// Make popup borders the same
-// across platforms and browser versions
-
+// Modern minimal border
 body {
-    border: 2px solid white;
+    border: none;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
 }
 
 html:not(.mobile):not(.preview) body.ext-tall {

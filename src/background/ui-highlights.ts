@@ -1,7 +1,6 @@
 import {readLocalStorage, writeLocalStorage} from './utils/extension-api';
 
 const proposedHighlights: string[] = [
-    'anniversary',
 ];
 
 const KEY_UI_HIDDEN_HIGHLIGHTS = 'ui-hidden-highlights';

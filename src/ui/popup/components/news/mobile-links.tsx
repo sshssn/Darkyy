@@ -2,7 +2,6 @@ import {m} from 'malevic';
 import {isFirefox} from 'utils/platform';
 
 import {PhoneIcon} from '../../../../ui/icons/phone-icon';
-import {MOBILE_URL} from '../../../../utils/links';
 import {getLocalMessage} from '../../../../utils/locales';
 import {Button} from '../../../controls';
 
@@ -19,7 +18,7 @@ export function MobileLinks({expanded, onLinkClick, onClose}: MobileLinksProps) 
             <div class="news__header">
                 <span class="news__header__text">
                     <span class="news__header__text__dark-reader">
-                        Dark Reader
+                        Darkyy
                     </span>
                     {' '}
                     <span class="news__header__text__mobile">
@@ -38,15 +37,6 @@ export function MobileLinks({expanded, onLinkClick, onClose}: MobileLinksProps) 
                             {getLocalMessage('mobile_text')}
                         </div>
                         <div class="news__mobile__learn-more-container">
-                            <a
-                                href={MOBILE_URL}
-                                class="news__mobile__learn-more"
-                                onclick={onLinkClick}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                {getLocalMessage('learn_more')}
-                            </a>
                             <div class="news__mobile__logos">
                                 <img class="news__os-icon" src="../assets/images/icon-android-dark.svg" />
                                 <img class="news__os-icon" src="../assets/images/icon-apple-white.svg" />

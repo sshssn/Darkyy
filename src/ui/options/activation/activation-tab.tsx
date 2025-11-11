@@ -2,7 +2,6 @@ import {m} from 'malevic';
 import {getContext} from 'malevic/dom';
 
 import type {ViewProps} from '../../../definitions';
-import {DONATE_URL} from '../../../utils/links';
 // import {getLocalMessage} from '../../../utils/locales';
 import {Button, ControlGroup, TextBox} from '../../controls';
 
@@ -72,13 +71,6 @@ export function ActivationTab(props: ViewProps): Malevic.Child {
             'activation-tab--checking': store.checking,
         }}
     >
-        <ControlGroup>
-            <ControlGroup.Control class="activation__get-code-control">
-                <a href={DONATE_URL} target="_blank" rel="noopener noreferrer">
-                    Get activation code
-                </a>
-            </ControlGroup.Control>
-        </ControlGroup>
         <ControlGroup>
             <ControlGroup.Control class="activation__email-control">
                 <TextBox

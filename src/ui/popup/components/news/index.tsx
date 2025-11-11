@@ -1,7 +1,6 @@
 import {m} from 'malevic';
 
 import type {News} from '../../../../definitions';
-import {BLOG_URL} from '../../../../utils/links';
 import {getLocalMessage, getUILanguage} from '../../../../utils/locales';
 import {Button} from '../../../controls';
 
@@ -40,7 +39,7 @@ export function NewsGroup({news, expanded, onNewsOpen, onClose}: NewsProps) {
                                 'news__event--has-icon': event.icon,
                             }}
                         >
-                            <a class="news__event__link" onclick={() => onNewsOpen(event)} href={event.url} target="_blank" rel="noopener noreferrer">
+                            <div class="news__event__link" onclick={() => onNewsOpen(event)}>
                                 {event.icon ?
                                     <span class="news__event__icon" style={{'background-image': `url('${event.icon}')`}}></span>
                                     : null}
@@ -48,23 +47,10 @@ export function NewsGroup({news, expanded, onNewsOpen, onClose}: NewsProps) {
                                     {formattedDate}
                                 </span>
                                 {event.headline}
-                            </a>
+                            </div>
                         </div>
                     );
                 })}
-                {(news.length <= NEWS_COUNT
-                    ? null
-                    : <a
-                        class={{
-                            'news__read-more': true,
-                            'news__read-more--unread': news.slice(NEWS_COUNT).find(({read}) => !read),
-                        }}
-                        href={BLOG_URL}
-                        target="_blank"
-                        onclick={() => onNewsOpen(...news)}
-                        rel="noopener noreferrer"
-                    >{getLocalMessage('read_more')}</a>
-                )}
             </div>
         </div>
     );

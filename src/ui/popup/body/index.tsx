@@ -2,7 +2,6 @@ import {m} from 'malevic';
 import {getContext} from 'malevic/dom';
 
 import type {ViewProps} from '../../../definitions';
-import {DONATE_URL, HOMEPAGE_URL} from '../../../utils/links';
 import {getLocalMessage} from '../../../utils/locales';
 import {isMobile} from '../../../utils/platform';
 import {Overlay} from '../../controls';
@@ -18,14 +17,9 @@ interface IndexStore {
 
 function Logo() {
     return (
-        <a
-            class="m-logo"
-            href={HOMEPAGE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            Dark Reader
-        </a>
+        <span class="m-logo">
+            Darkyy
+        </span>
     );
 }
 
@@ -100,19 +94,7 @@ function Pages(props: ViewProps) {
 }
 
 function DonateGroup() {
-    return (
-        <div class="m-donate-group">
-            <a class="m-donate-button" href={DONATE_URL} target="_blank" rel="noopener noreferrer">
-                <span class="m-donate-button__icon"></span>
-                <span class="m-donate-button__text">
-                    {getLocalMessage('donate')}
-                </span>
-            </a>
-            <label class="m-donate-description">
-                This project is sponsored by you
-            </label>
-        </div>
-    );
+    return null;
 }
 
 export default function Body(props: ViewProps) {
@@ -133,9 +115,6 @@ export default function Body(props: ViewProps) {
             </section>
             <section class="m-section pages-section">
                 <Pages {...props} />
-            </section>
-            <section class="m-section">
-                <DonateGroup />
             </section>
             <NewsSection {...props} />
             <Overlay />

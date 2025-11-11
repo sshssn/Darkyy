@@ -1,22 +1,22 @@
 <h2 align="center">Contributions</h2>
 
-<p align="center">You can contribute to and help Dark Reader in many ways. Read on below to learn how and thank you in advance.</p>
+<p align="center">You can contribute to and help Darkyy in many ways. Read on below to learn how and thank you in advance.</p>
 
 ## Sponsor
 
 <a href="https://opencollective.com/darkreader/donate" target="_blank" rel="noreferrer noopener"> <img src="https://opencollective.com/darkreader/donate/button@2x.png?color=blue" width=300 /></a>
 
-Sponsor the development of Dark Reader.
+Sponsor the development of Darkyy.
 
 ## Translation
 
 [Improve or suggest](https://github.com/darkreader/darkreader/tree/main/src/_locales) a translation. See the list of [language codes](https://developer.chrome.com/webstore/i18n#localeTable) that we can support.
 
-## Disabling Dark Reader on your site
+## Disabling Darkyy on your site
 
-Website pages can request Dark Reader to disable itself by embedding a "Dark Reader lock". The "lock" is a `<meta>` tag with `name` attribute set to `darkreader-lock` which is a child of `<head>` tag in the document.
+Website pages can request Darkyy to disable itself by embedding a "Dark Reader lock". The "lock" is a `<meta>` tag with `name` attribute set to `darkreader-lock` which is a child of `<head>` tag in the document.
 
-### Disabling Dark Reader statically
+### Disabling Darkyy statically
 
 Add `<meta name="darkreader-lock">` within your HTML document in `<head>` like so:
 ```html
@@ -25,7 +25,7 @@ Add `<meta name="darkreader-lock">` within your HTML document in `<head>` like s
 </head>
 ```
 
-### Disabling Dark Reader dynamically
+### Disabling Darkyy dynamically
 
 Add the "lock" dynamically like so (assuming browser already parsed enough of the document to create a `head` attribute):
 ```js
@@ -56,7 +56,7 @@ You can learn how to create a fix for the appropriate mode below.
 
 ## How to use the Dev Tools
 
-Dark Reader includes its own developer tools, allowing easier modification of its rules and quicker previews. The Dev Tools help you **fix minor issues** on a web page. These can include a dark icon on a dark background, removing a bright background, adding a white background to a transparent image, etc.
+Darkyy includes its own developer tools, allowing easier modification of its rules and quicker previews. The Dev Tools help you **fix minor issues** on a web page. These can include a dark icon on a dark background, removing a bright background, adding a white background to a transparent image, etc.
 
 Common use cases:
 
@@ -66,7 +66,7 @@ In **Filter mode**, it is a common practice to invert elements on the page that 
 
 The Dev Tools can help you fix these and other rule bugs.
 
-### Navigating to the Dark Reader Dev Tools
+### Navigating to the Darkyy Dev Tools
 
 #### Video walkthrough:
 https://github.com/user-attachments/assets/76a5d9bc-7553-4e50-acf5-5a9051cec152
@@ -76,7 +76,7 @@ https://github.com/user-attachments/assets/76a5d9bc-7553-4e50-acf5-5a9051cec152
 - Click on **element picker** (top-left corner). It is enabled automatically in Firefox.
 - Pick an incorrectly inverted element.
 - Choose a **[selector](https://developer.mozilla.org/docs/Web/CSS/CSS_Selectors)** for that element or all similar elements (for example, if it has `class="icon small"`, the selector may look like `.icon`).
-- Click **Dark Reader icon** to open the extension popup window.
+- Click **Darkyy icon** to open the extension popup window.
 - Switch to the **More** tab.
 - Click the **⛭ All settings** button at the bottom.
 - Switch to the **Advanced** section on the left.
@@ -94,7 +94,7 @@ https://github.com/user-attachments/assets/76a5d9bc-7553-4e50-acf5-5a9051cec152
 - Once you create the pull request, GitHub Actions will run tests behind the scenes to make sure your submission has the right code style. This will take a few minutes.
 - If you see a **red cross**, click **Details** to see what is wrong and edit the existing Pull Request.
 - When you see a **green checkmark**, then everything is fine.
-- A Dark Reader developer will **review** and merge your changes, making them available to all Dark Reader users.
+- A Darkyy developer will **review** and merge your changes, making them available to all Darkyy users.
 
 
 ## Editor & Rule Syntax
@@ -130,7 +130,7 @@ IGNORE IMAGE ANALYSIS
 
 ## Adding a new color scheme
 
-If you can add a new _popular_ or _unique_ but usable predefined color scheme to Dark Reader, you can add it to the `src/config/color-schemes.drconf` file. Please use the following steps to add a new color scheme:
+If you can add a new _popular_ or _unique_ but usable predefined color scheme to Darkyy, you can add it to the `src/config/color-schemes.drconf` file. Please use the following steps to add a new color scheme:
 
 - Open **[color-schemes.drconf](https://github.com/darkreader/darkreader/blob/main/src/config/color-schemes.drconf) file**.
 - Click **Edit** (login to GitHub first).
@@ -141,7 +141,7 @@ If you can add a new _popular_ or _unique_ but usable predefined color scheme to
 - GitHub actions will run tests to make sure it has the right code style.
 - If you see a **red cross**, click **Details** to see what is wrong and edit the existing Pull Request.
 - When you see a **green checkmark** then everything is fine.
-- A Dark Reader developer will **review** and merge your changes, making them available.
+- A Darkyy developer will **review** and merge your changes, making them available.
 
 ## Dynamic variables
 
@@ -202,7 +202,7 @@ CSS
 
 ## Adding new features or fixing bugs
 
-If you would like to **add a new feature** to Dark Reader or **fix a bug**, **submit an issue** in GitHub (if there is no existing one), **discuss** it with active contributors, and wait for **approval**.
+If you would like to **add a new feature** to Darkyy or **fix a bug**, **submit an issue** in GitHub (if there is no existing one), **discuss** it with active contributors, and wait for **approval**.
 
 To build and debug the extension **install the [Node.js](https://nodejs.org/)** LTS version.
 Install development dependencies by running `npm install` in the project root folder.
@@ -211,7 +211,7 @@ Then execute `npm run debug`.
 #### Chrome and Edge
 
 - Open the `chrome://extensions` page.
-- Disable the official Dark Reader version.
+- Disable the official Darkyy version.
 - Enable the **Developer mode**.
 - Click **Load unpacked extension** button.
 - Navigate to the project's `build/debug/chrome` folder.
@@ -219,7 +219,7 @@ Then execute `npm run debug`.
 #### Firefox
 
 - Open the `about:addons` page.
-- Disable the official Dark Reader version.
+- Disable the official Darkyy version.
 - Open the `about:debugging#addons` page.
 - Click the **Load Temporary Add-on** button.
 - Open the `build/debug/firefox/manifest.json` file.
